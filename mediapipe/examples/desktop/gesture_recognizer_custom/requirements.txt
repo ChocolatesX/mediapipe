@@ -1,0 +1,11 @@
+# Install mediapipe-model-maker separately with --no-deps on Windows:
+#   pip install "mediapipe-model-maker==0.2.1.4" --no-deps
+absl-py
+keras<3.0.0
+mediapipe
+numpy<2
+opencv-python
+pillow
+pyyaml>6.0.0
+setuptools==69.5.1
+tensorflow==2.15.1
